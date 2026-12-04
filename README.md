@@ -757,3 +757,21 @@ Your normal Claude Desktop and Claude web subscription remain separate from this
 The key idea is that Claude Code remains the harness, LiteLLM handles model routing, and NVIDIA supplies the models.
 
 You can change models, add skills, connect MCP servers and experiment with alternative interfaces without having to rebuild the entire setup.
+
+Disclaimer
+
+This project is an independent, community-provided integration. It is not affiliated with, endorsed by, or officially supported by Anthropic, NVIDIA, LiteLLM or any other third-party provider mentioned in this guide.
+
+API usage and costs: The starter kit does not provide free or unlimited AI usage. You are responsible for your NVIDIA account, API consumption, applicable charges and compliance with NVIDIA's terms and usage limits.
+
+Third-party services: Model availability, pricing, rate limits, API behaviour and service availability are controlled by their respective providers and may change without notice.
+
+Credentials: You are responsible for protecting your API keys and other credentials. Never publish them in repositories, screenshots or shared configuration files.
+
+Code and data: AI-generated output can be inaccurate or unsuitable for production. Review generated code, commands and changes before accepting or deploying them. Be mindful of the source code and other information you send to external AI services.
+
+Scripts and configuration: Review the starter kit and its scripts before running them. Use the setup at your own discretion.
+
+No warranty: This project is provided as-is, without guarantees of uninterrupted operation, compatibility with every model or complete feature parity with official Anthropic services.
+
+By using this setup, you acknowledge that you are responsible for your accounts, API usage, credentials and the code or other data you choose to process.
