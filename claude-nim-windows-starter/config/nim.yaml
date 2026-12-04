@@ -1,0 +1,28 @@
+model_list:
+  - model_name: nim-heavy
+    litellm_params:
+      model: nvidia_nim/nvidia/nemotron-3-ultra-550b-a55b
+      api_key: os.environ/NVIDIA_API_KEY
+
+  - model_name: nim-default
+    litellm_params:
+      model: nvidia_nim/minimaxai/minimax-m3.1-flash
+      api_key: os.environ/NVIDIA_API_KEY
+
+  - model_name: nim-fast
+    litellm_params:
+      model: nvidia_nim/nvidia/nemotron-3.5-lightning-30b-a3b
+      api_key: os.environ/NVIDIA_API_KEY
+
+  - model_name: nim-alt
+    litellm_params:
+      model: nvidia_nim/nvidia/nemotron-3.5-super-vl-120b-a12b
+      api_key: os.environ/NVIDIA_API_KEY
+
+litellm_settings:
+  drop_params: true
+  num_retries: 0
+  cooldown_time: 10
+
+general_settings:
+  master_key: sk-nim-local

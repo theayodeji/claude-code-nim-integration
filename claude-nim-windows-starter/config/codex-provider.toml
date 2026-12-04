@@ -1,0 +1,12 @@
+# Place this in PROJECT_ROOT\\.codex\\config.toml.
+# Project-level Codex settings apply only when the project is trusted.
+# This does not replace your user-level Codex configuration.
+
+model = "nim-default"
+model_provider = "local-litellm"
+
+[model_providers.local-litellm]
+name = "Local LiteLLM (NVIDIA NIM)"
+base_url = "http://127.0.0.1:4000/v1"
+wire_api = "chat"
+env_key = "CODEX_NIM_API_KEY"
